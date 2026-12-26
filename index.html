@@ -2,7 +2,7 @@
 <html lang="ja">
   <head>
     <meta charset="utf-8" />
-    <title>ENGINEER MASTERY｜スワイプ実験版</title>
+    <title>ENGINEER MASTERY｜タップ実験版</title>
     <meta name="robots" content="noindex" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="description" content="専門知識をSNS感覚で学ぶ。" />
@@ -14,24 +14,24 @@
     <link rel="icon" href="icon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="icon-180.png" />
     <link rel="preload" href="content.v1.json" as="fetch" crossorigin="anonymous" />
-    <link rel="stylesheet" href="./style-e8f3a436797e81b0.css" integrity="sha384-mfyH9gkr9d+YiYI5wBHFKRpCdsaopfWZqQgLqTbSDjBEU1IRpHnOJOmz1zE/5e7j"/>
+    <link rel="stylesheet" href="./style-cc28c12dda7063de.css" integrity="sha384-QhTjNELatdz+S5AjwaOlbCP929Seu1Yt+6T/MmqUrvPHaVpS3M/phwT2DYp/i/5A"/>
     
     
     
     
     
     
-    <script src="./platform-078b53adc176bd35.js" integrity="sha384-oMx+HnvIhmfq1iDuGVCTnVBY612kzT5gijgQ6MwqCmfWo/e+QBKreOHyeEmYmIyF"></script>
+    <script src="./platform-8ee5da8260d66ade.js" integrity="sha384-RwbyziFLJRc65+AzRmMartOSxU8uvqK40Qx/ut4ac33neM/U6yhtowUhL5VbInkY"></script>
     
 <script type="module">
-import init, * as bindings from './engineer-mastery-7d4d595c1d17deeb.js';
+import init, * as bindings from './engineer-mastery-fa3e3974326f2431.js';
 
 window.wasmBindings = bindings;
 
 let wasm;
 try {
 
-    wasm = await init({ module_or_path: './engineer-mastery-e35c9aea43bc1ccd_bg.wasm' });
+    wasm = await init({ module_or_path: './engineer-mastery-12789ad4f872135b_bg.wasm' });
 } catch (error) {
     dispatchEvent(new CustomEvent("TrunkApplicationStartupFailed", {detail: {error}}));
     throw error;
@@ -41,7 +41,7 @@ try {
 dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
 
 </script>
-  <link rel="modulepreload" href="./engineer-mastery-7d4d595c1d17deeb.js" crossorigin="anonymous" integrity="sha384-OmIZuwPd+Ga8+S6dZ34BJMzuFUZiT7RjE7I3+s67fyRdQ9EMEugvH0ZvlLmmtaV/"><link rel="preload" href="./engineer-mastery-e35c9aea43bc1ccd_bg.wasm" crossorigin="anonymous" integrity="sha384-s+BM3EtWPxKCaeGBNE1RViPK4XfMPJUXOuwOpSlAzJoo96IllldgF8Ti9AeEOXv3" as="fetch" type="application/wasm"></head>
+  <link rel="modulepreload" href="./engineer-mastery-fa3e3974326f2431.js" crossorigin="anonymous" integrity="sha384-8ijz1JeL5Q46+v62VjoO4l0rU/oTmey2aqiIRacSs7UsU7y8vOXFwX3FWiCl1lDF"><link rel="preload" href="./engineer-mastery-12789ad4f872135b_bg.wasm" crossorigin="anonymous" integrity="sha384-Q/At7H6AjubSQCHB622KpIBUOEqZRimw9DPfMY2K9YBAsO0bWe+fAMIha+HwKBUk" as="fetch" type="application/wasm"></head>
   <body>
     <div id="boot" aria-hidden="true">
       <svg viewBox="0 0 100 100" width="72">
