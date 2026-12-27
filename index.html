@@ -24,14 +24,14 @@
     <script src="./platform-8ee5da8260d66ade.js" integrity="sha384-RwbyziFLJRc65+AzRmMartOSxU8uvqK40Qx/ut4ac33neM/U6yhtowUhL5VbInkY"></script>
     
 <script type="module">
-import init, * as bindings from './engineer-mastery-0f34f5f27aa67fb8.js';
+import init, * as bindings from './engineer-mastery-010c1ee436cc4989.js';
 
 window.wasmBindings = bindings;
 
 let wasm;
 try {
 
-    wasm = await init({ module_or_path: './engineer-mastery-4534a895c01660fe_bg.wasm' });
+    wasm = await init({ module_or_path: './engineer-mastery-8eae63d8689bfe0c_bg.wasm' });
 } catch (error) {
     dispatchEvent(new CustomEvent("TrunkApplicationStartupFailed", {detail: {error}}));
     throw error;
@@ -41,7 +41,7 @@ try {
 dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
 
 </script>
-  <link rel="modulepreload" href="./engineer-mastery-0f34f5f27aa67fb8.js" crossorigin="anonymous" integrity="sha384-nPJ6nJvrrW+bHqnymgdcme68t3jZvIygPRISWS8Pl01rwUZEYJ4geSnqCBJG9zu/"><link rel="preload" href="./engineer-mastery-4534a895c01660fe_bg.wasm" crossorigin="anonymous" integrity="sha384-2wAqs4pFtvhNuKh48JHL3WLhseVeYBNldSW4c49KwplLcWSQtQPcpySHXdas7ozF" as="fetch" type="application/wasm"></head>
+  <link rel="modulepreload" href="./engineer-mastery-010c1ee436cc4989.js" crossorigin="anonymous" integrity="sha384-uIIBZFUT7o30h/izvjzQQq+VZMKE34dmqzMigyVytZlce0Kn2WNQmmDLDIG0u5Ri"><link rel="preload" href="./engineer-mastery-8eae63d8689bfe0c_bg.wasm" crossorigin="anonymous" integrity="sha384-9h827/EW5QymJ1rYwNbO6dZJBRbe56xF+t3F0FwSR4O8kLkaG2pXL0lJ5Jbdcz2d" as="fetch" type="application/wasm"></head>
   <body>
     <div id="boot" aria-hidden="true">
       <svg viewBox="0 0 100 100" width="72">
