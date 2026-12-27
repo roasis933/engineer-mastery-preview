@@ -2,7 +2,7 @@
 // 新しい版の部品がすべて揃うまで index.html を差し替えないので、新旧が混ざらない。
 const CACHE = new URL(registration.scope).pathname === "/engineer-mastery-preview/"
   ? "em-swipe-preview-1" : "em-1";
-const FIXED = ["content.v1.json", "manifest.webmanifest", "icon.svg", "icon-180.png", "icon-512.png"];
+const FIXED = ["content.review.json", "manifest.webmanifest", "icon.svg", "icon-180.png", "icon-512.png"];
 
 async function refresh() {
   const cache = await caches.open(CACHE);
